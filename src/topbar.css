@@ -1,0 +1,56 @@
+/* Horizontal workspace navigation and aubergine color system. */
+:root { --accent:#70435f; --accent-dark:#523047; --ink:#302a30; --surface:#fff; --line:#e9e3e7; }
+body { background:#f8f6f7; color:var(--ink); }
+.shell { display:block; }
+.shell>aside { position:sticky; top:0; width:100%; height:auto; min-height:76px; display:flex; flex-direction:row; align-items:center; background:#fff; color:#665b65; border:0; border-bottom:1px solid #e9e3e7; padding:0 28px; z-index:20; }
+.brand { padding:0; margin-right:32px; height:76px; flex-shrink:0; color:#392b37; }
+.logo { background:#70435f; }
+.nav-caption { display:none; }
+nav { display:flex; align-items:center; gap:3px; padding:0; flex:1; }
+nav button { position:relative; white-space:nowrap; gap:7px; padding:11px 10px; font-size:13px; color:#80717d; background:transparent; border-radius:6px; transition:background .18s ease,color .18s ease; }
+nav button svg { width:16px; height:16px; }
+nav button.active,nav button:hover { color:#70435f; background:#f3eaf0; box-shadow:none; }
+nav i { background:#e7d6e2; color:#70435f; padding:1px 5px; }
+.sidefoot { border:0; padding:0; margin:0 0 0 20px; }
+.sidefoot>span { background:#f0e7ed; color:#70435f; width:32px; height:32px; border-radius:50%; }
+.sidefoot>div { display:none; }
+.shell>main { width:100%; }
+.shell>main>header { max-width:1440px; margin:auto; height:48px; background:transparent; border:0; padding:0 40px; }
+.shell>main>header b { font-size:12px; color:#94858f; }
+.demo { color:#8b7b87; background:#efe9ed; font-size:11px; }
+.demo span { background:#b298aa; }
+.page { padding-top:18px; max-width:1440px; animation:page-arrive .28s ease-out both; }
+.primary { background:#70435f; box-shadow:0 2px 3px #70435f16; }
+.primary:hover { background:#523047; transform:translateY(-1px); }
+.primary,.secondary,.approve,.reject { transition:background .18s ease,transform .18s ease,box-shadow .18s ease; }
+.secondary { color:#6c5264; border-color:#e3d8df; }
+.secondary:hover { background:#f7f0f4; border-color:#cbb4c3; }
+button:active { transform:translateY(1px); }
+.review-strip { background:#efe5ed; border-color:#e5d7e1; }
+.review-count { color:#70435f; border-color:#dbc6d5; }
+.review-strip p { color:#927789; }
+.metric strong { color:#493745; }
+.metric { border-color:#e6dee3; }
+section { border-color:#e9e3e7; box-shadow:0 2px 7px #392b3703; }
+th { background:#faf8f9; color:#958791; border-color:#eee8ec; }
+tbody tr { transition:background .15s ease; }
+tbody tr:hover { background:#fbf6f9; }
+td { border-color:#f0eaee; }
+.link,.back,.tabs button.active { color:#70435f; }
+.tabs button.active { border-color:#70435f; }
+.tabs button { transition:color .18s ease; }
+.avatar,.badge.blue { background:#efe3eb; color:#805570; }
+.stageicon.running { background:#efe3eb; color:#805570; }
+.progress i,.timeline i { background:#986d89; }
+.shell .decision { background:#fdfafb; border-color:#e8dce4; }
+.scenario,.drop { background:#fdfafb; border-color:#e6dce3; }
+.drop svg,.scenario-title>svg { color:#a07c92; }
+.reportscore,.expect { background:#f6eff3; }
+.factor small { color:#8a617b; }
+.fields input:focus,.reviewbox textarea:focus { border-color:#b38aa3; box-shadow:0 0 0 3px #70435f0c; }
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible { outline-color:#ae84a0; }
+.stagebody { animation:page-arrive .2s ease-out; }
+@keyframes page-arrive { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:translateY(0); } }
+@media(max-width:1200px) { .shell>aside { flex-wrap:wrap; padding:0 24px; } .brand { height:60px; margin-right:auto; } nav { order:3; flex-basis:100%; padding:0 0 10px; justify-content:center; } .sidefoot { margin-left:auto; } }
+@media(max-width:760px) { .shell>aside,.shell>aside.open { transform:none; width:100%; padding:0 16px; position:sticky; } .brand { height:56px; font-size:18px; } nav { justify-content:flex-start; overflow-x:auto; flex-wrap:nowrap; scrollbar-width:thin; gap:4px; } nav button { padding:9px 10px; font-size:12px; } nav button svg { display:none; } .hamb,.mobile-close { display:none; } .shell>main>header { padding:0 18px; height:42px; } .page { padding-top:12px; } .sidefoot { padding:0; } .pagehead { flex-wrap:wrap; gap:15px; } .review-strip { gap:14px; } }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }

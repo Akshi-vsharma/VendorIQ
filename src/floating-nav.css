@@ -1,0 +1,78 @@
+/* A single floating navigation surface anchors the workspace. */
+.overview-page .activity { display:grid; grid-template-columns:220px minmax(0,1fr); gap:22px 36px; padding:26px; border:1px solid #e9e3e7; border-radius:10px; }
+.overview-page .activity .sectionhead { grid-column:1/-1; margin:0; padding-bottom:18px; border-bottom:1px solid #eee8ec; }
+.overview-page .activity .sectionhead>div { display:block; }
+.overview-page .activity .sectionhead p { margin:7px 0 0; line-height:1.5; }
+.overview-page .activity .rate { grid-row:auto; padding:8px 28px 8px 0; border-right:1px solid #eee8ec; }
+.overview-page .activity .rate>div { min-height:0; gap:8px; }
+.activity-events { min-width:0; }
+.activity-events>button { display:flex; align-items:flex-start; gap:12px; width:100%; text-align:left; border:0; border-bottom:1px solid #eee8ec; background:transparent; padding:14px 0; }
+.activity-events>button:first-child { padding-top:0; }
+.activity-events>button:last-child { padding-bottom:0; border-bottom:0; }
+.activity-events>button>div { display:grid; gap:5px; min-width:0; }
+.activity-events b { font-size:14px; font-weight:500; color:#403546; }
+.activity-events small { font-size:12px; color:#89808e; line-height:1.5; }
+@media(max-width:760px) { .overview-page .activity { grid-template-columns:1fr; padding:20px; gap:20px; } .overview-page .activity .rate { border-right:0; border-bottom:1px solid #eee8ec; padding:0 0 20px; } }
+.shell { background:radial-gradient(ellipse at 85% 0%,#ecdde9 0%,transparent 42%),#f7f5f8; min-height:100vh; }
+.shell { padding-top:18px; }
+.shell>aside {
+  top:16px;
+  width:calc(100% - 48px);
+  max-width:1392px;
+  min-height:64px;
+  margin:0 auto;
+  padding:0 20px;
+  border:1px solid #453047;
+  border-radius:16px;
+  background:rgba(43,29,46,.97);
+  box-shadow:0 6px 10px #2b1d2e10,0 18px 36px -18px #2b1d2e80;
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+.brand { height:64px; margin-right:24px; font-size:19px; color:#fff; }
+.logo { background:#d9b3d5; color:#3c2340; }
+nav { gap:4px; }
+nav button { border-radius:9px; padding:10px; color:#c5b6c8; }
+nav button:hover { background:#49324d; color:#fff; }
+nav button.active { background:#ead3e7; color:#48264d; }
+nav i { background:#67486c; color:#f5e6f5; }
+nav button.active i { background:#d7b3d3; color:#48264d; }
+.sidefoot { padding-left:18px; border-left:1px solid #554059; }
+.sidefoot>span { background:#65456a; color:#f5e6f5; }
+.primary { background:#713b78; box-shadow:0 3px 8px #713b7825; }
+.primary:hover { background:#58275f; box-shadow:0 5px 14px #713b7835; }
+.review-strip { background:#ede0ee; border:1px solid #d9bfdc; border-left:4px solid #874c90; }
+.review-count { color:#713b78; border-color:#d0b0d4; font-size:38px; }
+.review-strip b { color:#4c2b53; font-size:16px; }
+.review-strip p { color:#826689; }
+.metric:nth-child(2) strong { color:#287556; }
+.metric:nth-child(3) strong { color:#ab6f21; }
+.metric:nth-child(4) strong { color:#b25262; }
+.metric:nth-child(5) strong { color:#854491; }
+.badge.green { background:#def1e6; color:#256344; }
+.badge.amber { background:#f9edcd; color:#896016; }
+.badge.red { background:#f7e0e4; color:#a13f53; }
+.sectionhead h2 { color:#3c2b44; }
+.pagehead h1 { color:#322039; }
+.link,.back,.tabs button.active { color:#82478b; }
+.tabs button.active { border-color:#82478b; }
+.avatar { background:#ecd7ee; color:#82478b; }
+.progress i { background:#94549d; }
+.shell>main>header { height:58px; padding-top:6px; }
+.pagehead h1 { letter-spacing:-1.1px; }
+.pagehead { margin-bottom:26px; }
+@media(min-width:1440px) { .shell>aside { width:calc(100% - 80px); } }
+@media(max-width:1200px) {
+  .shell>aside { padding:0 18px; }
+  .brand { height:56px; margin-right:auto; }
+  nav { padding-bottom:12px; }
+  .sidefoot { margin-left:auto; }
+}
+@media(max-width:760px) {
+  .shell { padding-top:10px; }
+  .shell>aside,.shell>aside.open { top:10px; width:calc(100% - 24px); padding:0 12px; border-radius:13px; }
+  .brand { height:50px; font-size:18px; }
+  nav { padding-bottom:10px; }
+  nav button { padding:9px 11px; }
+  .shell>main>header { height:50px; }
+}
